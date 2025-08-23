@@ -1,6 +1,6 @@
 import React from "react";
 import { View, Text, StyleSheet, TouchableOpacity } from "react-native";
-import NavigationService from "./navigation/services/NavigationService";
+import NavigationService from "../navigation/services/NavigationService";
 
 const SignupScreen: React.FC = () => {
   const handleSignup = () => {

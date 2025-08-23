@@ -1,5 +1,6 @@
 export type RootStackParamList = {
   Main: undefined;
+  SplashScreen: undefined
   Login: undefined;
   Signup: undefined;
 

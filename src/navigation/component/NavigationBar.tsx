@@ -43,12 +43,17 @@ const NavigationBar: React.FC = () => {
           ],
         },
       ]}
+      pointerEvents={isNavBarVisible ? 'auto' : 'none'}
+
     >
+      
       <View style={styles.navBar}>
+        
         {tabsConfig.map((item) => {
           const isFocused = activeTab === item.name;
 
           return (
+            
             <TouchableOpacity
               key={item.name}
               style={[

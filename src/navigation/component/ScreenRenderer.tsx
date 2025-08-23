@@ -1,8 +1,8 @@
-
 import React from 'react';
 import { View } from 'react-native';
 import { useAppSelector } from '../../navigation/store/hooks/redux';
 import { getTabConfig } from '../../config/tabsConfig';
+import { TabName } from '../types/navigation';
 
 const PersistentScreenRenderer: React.FC = () => {
   const { 
@@ -15,12 +15,12 @@ const PersistentScreenRenderer: React.FC = () => {
     settingsParams 
   } = useAppSelector(state => state.navigation);
 
-  const renderTabScreens = (tabName: 'Home' | 'Dashboard' | 'Settings') => {
+  const renderTabScreens = (tabName: TabName) => {
     const tabConfig = getTabConfig(tabName);
     if (!tabConfig) return null;
 
     let currentScreen: string;
-    let params: any = {};
+    let params: Record<string, any> = {};
     let stack: string[];
 
     switch (tabName) {
@@ -49,6 +49,10 @@ const PersistentScreenRenderer: React.FC = () => {
     const ScreenComponent = screenConfig.component;
     const isVisible = activeTab === tabName;
 
+    // ✅ Memoize objects to prevent unnecessary re-renders
+    const route = React.useMemo(() => ({ params }), [params]);
+    const navigation = React.useMemo(() => ({}), []);
+
     return (
       <View
         key={tabName}
@@ -57,7 +61,7 @@ const PersistentScreenRenderer: React.FC = () => {
           display: isVisible ? 'flex' : 'none',
         }}
       >
-        <ScreenComponent route={{ params }} navigation={{}} />
+        <ScreenComponent route={route} navigation={navigation} />
       </View>
     );
   };

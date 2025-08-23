@@ -1,6 +1,6 @@
 
 import { createAsyncThunk, createSlice, PayloadAction } from "@reduxjs/toolkit";
-import ApiClient from "../apiServices/ApiClient";
+import ApiClient from "../../apiServices/ApiClient";
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 import { LoginResponse } from "./model/User";

@@ -1,6 +1,6 @@
 import { configureStore } from '@reduxjs/toolkit';
 import navigationSlice from './navigation/store/navigationslice';
-import authReducer from './auth/authSlice'; // ✅ adjust path if needed
+import authReducer from './slice/auth/authSlice'; // ✅ adjust path if needed
 
 export const store = configureStore({
   reducer: {

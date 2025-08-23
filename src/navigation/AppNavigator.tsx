@@ -7,9 +7,9 @@ import { createNativeStackNavigator, NativeStackNavigationOptions } from '@react
 import { RootStackParamList } from './types/navigation';
 import { navigationRef } from './services/NavigationService';
 import MainContainer from './component/mainContainter';
-import LoginScreen from '../login';
-import SignupScreen from '../SIGNUP';
-import HomeDetailScreen from '../screens/homedetail';
+import LoginScreen from '../screens/login';
+import SignupScreen from '../screens/SIGNUP';
+import SplashScreen from '../screens/splash';
 
 // Stack navigator
 const RootStack = createNativeStackNavigator<RootStackParamList>();
@@ -26,9 +26,13 @@ const RootNavigator: React.FC = () => {
   return (
     <NavigationContainer ref={navigationRef}>
       <RootStack.Navigator
-        initialRouteName="Main"
+        initialRouteName="SplashScreen"
         screenOptions={screenOptions}
       >
+         <RootStack.Screen 
+          name="SplashScreen" 
+          component={SplashScreen}
+        />
         <RootStack.Screen 
           name="Main" 
           component={MainContainer}

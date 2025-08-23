@@ -7,8 +7,8 @@ const HomeScreen: React.FC = () => {
   const navigation = useAppNavigation();
 
   const handleGoToDetail = () => {
-    // Navigate within tab system
-navigation.navigate( 'homedetail', { id: '123', title: 'Sample Detail' }, true);
+    
+navigation.navigate( 'HomeDetail', { id: '123', title: 'Sample Detail' }, true);
 
   };
 

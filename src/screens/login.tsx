@@ -11,8 +11,8 @@ import {
   Alert,
 } from "react-native";
 import { useDispatch, useSelector } from "react-redux";
-import { AppDispatch, RootState } from "./store";
-import { loginUser, clearError } from "./auth/authSlice";
+import { AppDispatch, RootState } from "../store";
+import { loginUser, clearError } from "../slice/auth/authSlice";
 
 const LoginScreen: FC = () => {
   const [email, setEmail] = useState("");
@@ -23,7 +23,6 @@ const LoginScreen: FC = () => {
     (state: RootState) => state.auth
   );
 
-  // ✅ Clear error when component unmounts or when user starts typing
   useEffect(() => {
     return () => {
       if (error) {
