@@ -6,9 +6,9 @@ import {
   StyleSheet,
   Animated,
 } from 'react-native';
-import { useAppSelector } from '../../navigation/store/hooks/redux';
 import { useAppNavigation } from '../hooks/useNavigation';
 import { tabsConfig } from '../../config/tabsConfig';
+import { useAppSelector } from '../store/hooks/redux';
 
 const NavigationBar: React.FC = () => {
   const { isNavBarVisible, activeTab } = useAppSelector((state) => state.navigation);

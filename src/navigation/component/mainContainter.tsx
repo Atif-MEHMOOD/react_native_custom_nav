@@ -6,18 +6,7 @@ import ScreenRenderer from './ScreenRenderer';
 import ScreenWrapper from './screenWraper';
 
 const MainContainer: React.FC = () => {
-  const navigation = useAppNavigation();
 
-  // Remove the automatic showNavBar call
-  // The navbar visibility should be controlled by individual navigation actions
-  // useFocusEffect(
-  //   React.useCallback(() => {
-  //     navigation.showNavBar(); // This was overriding navbar visibility settings
-  //     return () => {
-  //       // Optional cleanup
-  //     };
-  //   }, [navigation])
-  // );
 
   return (
     <ScreenWrapper backgroundColor="#f8f9fa">

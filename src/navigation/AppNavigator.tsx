@@ -9,6 +9,7 @@ import { navigationRef } from './services/NavigationService';
 import MainContainer from './component/mainContainter';
 import LoginScreen from '../login';
 import SignupScreen from '../SIGNUP';
+import HomeDetailScreen from '../screens/homedetail';
 
 // Stack navigator
 const RootStack = createNativeStackNavigator<RootStackParamList>();
@@ -36,10 +37,13 @@ const RootNavigator: React.FC = () => {
           name="Login" 
           component={LoginScreen}
         />
+        
         <RootStack.Screen 
           name="Signup" 
           component={SignupScreen}
         />
+   
+
       </RootStack.Navigator>
     </NavigationContainer>
   );

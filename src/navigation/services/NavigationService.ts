@@ -14,6 +14,7 @@ class NavigationService {
       (navigationRef as any).navigate(name, params);
     }
   }
+  
 
   goBack(): void {
     if (navigationRef.isReady() && navigationRef.canGoBack()) {

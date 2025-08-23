@@ -2,6 +2,7 @@ export type RootStackParamList = {
   Main: undefined;
   Login: undefined;
   Signup: undefined;
+
 };
 
 export type TabName = 'Home' | 'Dashboard' | 'Settings';

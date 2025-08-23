@@ -8,13 +8,15 @@ const HomeScreen: React.FC = () => {
 
   const handleGoToDetail = () => {
     // Navigate within tab system
-navigation.navigate('HomeDetail', { id: '123', title: 'Sample Detail' }, true);
+navigation.navigate( 'homedetail', { id: '123', title: 'Sample Detail' }, true);
 
   };
 
   const handleNavigateToSettings = () => {
     // Switch to different tab
-   navigation.navigate('HomeInfo', {  }, true);
+
+
+  //  navigation.navigate('HomeInfo', {  }, true);
 
 
   };
