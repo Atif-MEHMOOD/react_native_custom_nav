@@ -29,6 +29,7 @@ navigation.navigate( 'HomeDetail', { id: '123', title: 'Sample Detail' }, true);
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Home</Text>
+      
       <Text style={styles.subtitle}>Welcome to your app!</Text>
 
       <TouchableOpacity style={styles.button} onPress={handleGoToDetail}>

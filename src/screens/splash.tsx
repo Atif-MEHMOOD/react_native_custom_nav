@@ -11,7 +11,7 @@ const SplashScreen: React.FC = () => {
       NavigationService.navigateToLogin();
     }, 1500); // 3 seconds delay
 
-    // Cleanup timer if component unmounts
+    // Cleanup timer if component unmount
     return () => clearTimeout(timer);
   }, []);
 

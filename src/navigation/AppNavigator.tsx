@@ -26,7 +26,7 @@ const RootNavigator: React.FC = () => {
   return (
     <NavigationContainer ref={navigationRef}>
       <RootStack.Navigator
-        initialRouteName="SplashScreen"
+        initialRouteName="Main"
         screenOptions={screenOptions}
       >
          <RootStack.Screen 

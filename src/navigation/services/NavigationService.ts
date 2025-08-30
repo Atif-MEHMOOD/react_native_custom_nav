@@ -106,7 +106,7 @@ class NavigationService {
   }
 
   // Navigate to main and hide tabs
-  navigateToMainWithoutTabs(): void {
+  navigateToMain(): void {
     this.navigate('Main');
   }
 }

@@ -101,11 +101,10 @@ const SettingsScreen: React.FC = () => {
   const navigationState = useAppSelector((state) => state.navigation);
 
   const handleGoToDetail = () => {
-    navigation.navigate('SettingsDetail', { section: 'profile' }, true);
+    navigation.navigate('SettingsDetail', { section: 'profile' }, false);
   };
 
   const handleGoToAbout = () => {
-    navigation.navigate('About', { version: '1.0.0' }, true);
   };
 
   const handleGoToLogin = () => {
@@ -121,7 +120,7 @@ const SettingsScreen: React.FC = () => {
         { 
           text: "Reset", 
           style: "destructive",
-          onPress: () => navigation.resetStack('Settings')
+          onPress: () => navigation.resetStack('Home')
         }
       ]
     );

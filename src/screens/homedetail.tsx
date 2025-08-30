@@ -20,7 +20,8 @@ const HomeDetailScreen: React.FC<HomeDetailScreenProps> = ({ route }) => {
   };
 
   const handleNavigateToProfile = () => {
-     navigation.navigate('Analytics', {}, true);
+        navigation.navigate('DashboardDetail', { id: '1233f' }, true);
+
   };
 
   return (
